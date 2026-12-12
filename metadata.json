@@ -1,0 +1,6 @@
+{
+  "name": "Auto Doctor Pro",
+  "description": "Offline native Android OBD-II automotive diagnostic scanner for real ELM327 Wi-Fi adapters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
